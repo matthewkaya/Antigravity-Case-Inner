@@ -1,0 +1,303 @@
+<section id="a1-canta-yerlesimleri" aria-label="Antigravity A1 çanta yerleşimleri">
+  <style>
+    #a1-canta-yerlesimleri {
+      --plan-fill: color-mix(in srgb, var(--foreground) 4%, var(--background));
+      --plan-edge: color-mix(in srgb, var(--foreground) 54%, var(--background));
+      --plan-line: color-mix(in srgb, var(--foreground) 28%, var(--background));
+      --plan-device: var(--viz-series-1, var(--blue));
+      --plan-charge: var(--viz-series-2, var(--orange));
+      --plan-gap: calc(var(--font-size-base) * 1);
+    }
+    #a1-canta-yerlesimleri .plans { margin-top: var(--plan-gap); }
+    #a1-canta-yerlesimleri .plan { margin: 0 0 var(--plan-gap); }
+    #a1-canta-yerlesimleri .plan figcaption { margin-bottom: calc(var(--plan-gap) * .45); }
+    #a1-canta-yerlesimleri .plan svg { display: block; width: 100%; max-width: 650px; height: auto; overflow: hidden; }
+    #a1-canta-yerlesimleri .plan--drawer svg { max-width: 540px; }
+    #a1-canta-yerlesimleri .plan--drawer figure { margin: 0; }
+    #a1-canta-yerlesimleri .plan svg * { vector-effect: non-scaling-stroke; }
+    #a1-canta-yerlesimleri .case { fill: var(--plan-fill); stroke: var(--plan-edge); stroke-width: 1.15; }
+    #a1-canta-yerlesimleri .rim { fill: none; stroke: var(--plan-line); stroke-width: .8; }
+    #a1-canta-yerlesimleri .case-edge { fill: var(--background); stroke: var(--plan-edge); }
+    #a1-canta-yerlesimleri .pocket { fill: var(--background); stroke: var(--plan-line); }
+    #a1-canta-yerlesimleri .drone-pocket {
+      fill: color-mix(in srgb, var(--plan-device) 9%, var(--background));
+      stroke: var(--plan-device);
+    }
+    #a1-canta-yerlesimleri .charging {
+      fill: color-mix(in srgb, var(--plan-charge) 8%, var(--background));
+      stroke: color-mix(in srgb, var(--plan-charge) 68%, var(--plan-edge));
+    }
+    #a1-canta-yerlesimleri .drone-shape { fill: var(--background); stroke: var(--plan-device); stroke-width: 1; }
+    #a1-canta-yerlesimleri .part { fill: none; stroke: var(--plan-edge); stroke-linecap: round; stroke-linejoin: round; }
+    #a1-canta-yerlesimleri .part-detail { fill: none; stroke: var(--plan-line); stroke-linecap: round; }
+    #a1-canta-yerlesimleri .strut { fill: none; stroke: var(--plan-device); stroke-linecap: round; }
+    #a1-canta-yerlesimleri .part-fill { fill: var(--plan-fill); stroke: var(--plan-line); }
+    #a1-canta-yerlesimleri .padding { fill: var(--plan-device); stroke: none; }
+    #a1-canta-yerlesimleri .wire { fill: none; stroke: var(--plan-charge); stroke-dasharray: 4 4; stroke-width: 1.5; }
+    #a1-canta-yerlesimleri .terminal { fill: var(--background); stroke: var(--plan-charge); stroke-width: 1.5; }
+    #a1-canta-yerlesimleri .label { fill: var(--foreground); text-anchor: middle; dominant-baseline: central; font-weight: 500; }
+    #a1-canta-yerlesimleri .plan-note { margin: 0 0 var(--plan-gap); }
+    #a1-canta-yerlesimleri .line-key { display: inline-block; width: 1.4em; margin-right: .35em; vertical-align: middle; border-top: 1.5px dashed var(--plan-charge); }
+    #a1-canta-yerlesimleri .pad-key { display: inline-block; width: .85em; height: .6em; margin-right: .35em; vertical-align: baseline; border-radius: 2px; background: var(--plan-device); }
+  </style>
+
+  <div class="nav nav-pills" role="tablist" aria-label="Çanta tasarımları">
+    <button class="nav-link active" id="a1-compact-tab" type="button" role="tab" aria-controls="a1-compact" aria-selected="true">Kompakt çanta</button>
+    <button class="nav-link" id="a1-flat-tab" type="button" role="tab" aria-controls="a1-flat" aria-selected="false">Tek kat ve şarj</button>
+    <button class="nav-link" id="a1-open-tab" type="button" role="tab" aria-controls="a1-open" aria-selected="false">Kollar açık</button>
+  </div>
+
+  <div class="plans" id="a1-compact" role="tabpanel" aria-labelledby="a1-compact-tab">
+    <figure class="plan">
+      <figcaption>Dolgu çanta · 470 × 381 × 165 mm iç hacim</figcaption>
+      <svg data-plan="compact" role="img" aria-label="Katlı A1 üstte. Gözlük, çift çubuklu kumanda ve Grip aşağıda. Yedek parçalar alttaki uzun cepte."></svg>
+    </figure>
+    <figure class="plan plan--drawer">
+      <figcaption>Drone altından çıkarılan tepsi · Katlı hub ve üç ayrı pil yuvası</figcaption>
+      <svg data-plan="compactDrawer" role="img" aria-label="Drone altındaki tepside şarj hub’ı, powerbank, Vision pili ve üç ayrı uçuş pili yuvası."></svg>
+    </figure>
+  </div>
+
+  <div class="plans" id="a1-flat" role="tabpanel" aria-labelledby="a1-flat-tab" hidden>
+    <figure class="plan">
+      <figcaption>Sert çanta · 518 × 391 × 227 mm iç hacim</figcaption>
+      <svg data-plan="flat" role="img" aria-label="Katlı A1, gözlük, kumandalar, üç pilli şarj hub’ı, powerbank, Vision pili ve aletler aynı düzlemde. Alt kablo kanalı powerbank’i dört cihaza bağlıyor."></svg>
+    </figure>
+    <p class="plan-note"><span class="line-key" aria-hidden="true"></span>Taban altındaki dört USB-C hattı</p>
+  </div>
+
+  <div class="plans" id="a1-open" role="tabpanel" aria-labelledby="a1-open-tab" hidden>
+    <figure class="plan">
+      <figcaption>Üst tepsi · 518 × 391 × 227 mm iç hacimli sert çanta</figcaption>
+      <svg data-plan="open" role="img" aria-label="Üst tepside kolları açık A1 ve sağda Grip kumanda. Dronun gövdesine yakın iki temas pedi."></svg>
+    </figure>
+    <figure class="plan">
+      <figcaption>Alt tepsi · Kumanda, gözlük ve şarj ekipmanı</figcaption>
+      <svg data-plan="openDrawer" role="img" aria-label="Alt tepside gözlük, çift çubuklu kumanda, hub, Vision pili, üç ayrı uçuş pili yuvası, powerbank ve aksesuar bölmesi."></svg>
+    </figure>
+  </div>
+
+  <p class="text-small text-muted"><span class="pad-key" aria-hidden="true"></span>Gövdeye oturan yumuşak pedler · Yerleşim ölçüleri ön taslaktır.</p>
+
+  <script>
+    (() => {
+      const root = document.getElementById('a1-canta-yerlesimleri');
+      const svgNamespace = 'http://www.w3.org/2000/svg';
+      const layouts = {
+        compact: {
+          width: 470, depth: 381, slots: [
+            [12, 12, 397, 177, 'folded', 'A1 · koruyucular takılı'],
+            [12, 204, 186, 118, 'goggles', 'Vision gözlük'],
+            [206, 204, 162, 126, 'remote', 'Çift çubuklu'],
+            [380, 204, 64, 151, 'grip', 'Grip'],
+            [12, 335, 231, 35, 'tools', 'Pervane · ip · aletler']
+          ]
+        },
+        compactDrawer: {
+          width: 397, depth: 177, drawer: true, slots: [
+            [8, 8, 143, 101, 'hub', 'Katlı hub'],
+            [163, 8, 168, 65, 'bank', 'Powerbank'],
+            [8, 117, 105, 53, 'visionBattery', 'Vision pili'],
+            [162, 78, 59, 95, 'flightBattery', 'Pil'],
+            [229, 78, 59, 95, 'flightBattery', 'Pil'],
+            [296, 78, 59, 95, 'flightBattery', 'Pil']
+          ]
+        },
+        flat: {
+          width: 518, depth: 391, slots: [
+            [12, 12, 394, 177, 'folded', 'A1 · koruyucular takılı'],
+            [416, 12, 90, 166, 'hubVertical', '3’lü hub'],
+            [12, 200, 186, 118, 'goggles', 'Vision gözlük'],
+            [207, 200, 162, 125, 'remote', 'Çift çubuklu'],
+            [379, 200, 55, 150, 'grip', 'Grip'],
+            [442, 200, 64, 167, 'bankVertical', 'Powerbank'],
+            [12, 328, 106, 52, 'visionBattery', 'Vision pili'],
+            [129, 338, 235, 42, 'tools', 'Pervane · ip · aletler']
+          ],
+          wire: 'M474 366V383H65V379 M474 383H405V350 M374 383V329H285V324 M474 383H512V90H506',
+          terminals: [[474, 366], [65, 379], [405, 350], [285, 324], [506, 90]],
+        },
+        open: {
+          width: 518, depth: 391, slots: [
+            [11, 12, 408, 335, 'open', 'A1 · kollar açık'],
+            [435, 16, 65, 151, 'grip', 'Grip']
+          ]
+        },
+        openDrawer: {
+          width: 518, depth: 391, drawer: true, slots: [
+            [12, 12, 186, 118, 'goggles', 'Vision gözlük'],
+            [211, 12, 162, 126, 'remote', 'Çift çubuklu'],
+            [397, 12, 106, 155, 'hubVertical', '3’lü hub'],
+            [12, 145, 168, 74, 'bank', 'Powerbank'],
+            [211, 155, 106, 53, 'visionBattery', 'Vision pili'],
+            [12, 243, 59, 101, 'flightBattery', 'Pil'],
+            [81, 243, 59, 101, 'flightBattery', 'Pil'],
+            [150, 243, 59, 101, 'flightBattery', 'Pil'],
+            [227, 230, 270, 118, 'tools', 'Pervane · ip · aletler']
+          ]
+        }
+      };
+
+      function shape(parent, tag, attributes, styleClass) {
+        const element = document.createElementNS(svgNamespace, tag);
+        for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+        if (styleClass) element.setAttribute('class', styleClass);
+        parent.append(element);
+        return element;
+      }
+
+      function rect(parent, x, y, width, height, radius, styleClass) {
+        return shape(parent, 'rect', {x, y, width, height, rx: radius}, styleClass);
+      }
+
+      function path(parent, d, styleClass = 'part') {
+        return shape(parent, 'path', {d}, styleClass);
+      }
+
+      function circle(parent, cx, cy, r, styleClass = 'part') {
+        return shape(parent, 'circle', {cx, cy, r}, styleClass);
+      }
+
+      function propeller(parent, x, y, radius) {
+        const guard = shape(parent, 'g', {transform: 'translate(' + x + ' ' + y + ')'});
+        circle(guard, 0, 0, radius, 'drone-shape');
+        circle(guard, 0, 0, radius - 6, 'part-detail');
+        path(guard, 'M0 -64V64 M-64 0H64 M-45 -45L45 45 M45 -45L-45 45', 'part-detail');
+        path(guard, 'M-46 24Q-26 2 0 -5Q30 -29 46 -24Q29 -4 2 6Q-30 29 -46 24Z', 'strut');
+        circle(guard, 0, 0, 5, 'drone-shape');
+      }
+
+      function drone(parent, width, height, open) {
+        const centerX = width / 2;
+        const centerY = height / 2;
+        const body = shape(parent, 'g', {transform: 'translate(' + centerX + ' ' + centerY + ')'});
+        if (open) {
+          path(body, 'M-24 -45L-113 -85 M24 -45L113 -85 M-25 49L-113 85 M25 49L113 85', 'strut');
+          for (const x of [-116, 116]) {
+            for (const y of [-78, 78]) propeller(body, x, y, 81);
+          }
+        } else {
+          path(body, 'M-28 8L-107 -12 M28 8L107 -12', 'strut');
+          propeller(body, -110, 0, 79);
+          propeller(body, 110, 0, 79);
+        }
+        path(body, 'M-23 -54Q0 -69 23 -54L31 -29L29 45L17 67H-17L-29 45L-31 -29Z', 'drone-shape');
+        rect(body, -14, -52, 28, 19, 7, 'part-fill');
+        circle(body, 0, -43, 4, 'part');
+        rect(body, -18, 18, 36, 39, 9, 'part-fill');
+        rect(body, -38, 5, 9, 22, 2, 'padding');
+        rect(body, 29, 5, 9, 22, 2, 'padding');
+      }
+
+      function drawPart(parent, type, width, height) {
+        const x = width / 2;
+        const y = height / 2;
+        const part = shape(parent, 'g', {transform: 'translate(' + x + ' ' + y + ')'});
+        switch (type) {
+          case 'goggles':
+            path(part, 'M-74 -15Q-74 -30 -52 -31H52Q74 -30 74 -15V8Q72 29 47 29H22L0 18L-22 29H-47Q-72 29 -74 8Z');
+            path(part, 'M-74 -9L-82 -34 M74 -9L82 -34 M-78 3Q-86 13 -78 23 M78 3Q86 13 78 23', 'part-detail');
+            circle(part, -36, -1, 18);
+            circle(part, 36, -1, 18);
+            circle(part, -36, -1, 11, 'part-detail');
+            circle(part, 36, -1, 11, 'part-detail');
+            break;
+          case 'remote':
+            path(part, 'M-64 -20Q-60 -36 -42 -36H42Q60 -36 64 -20L71 20Q74 37 59 37H47L21 19H-21L-47 37H-59Q-74 37 -71 20Z');
+            circle(part, -39, -7, 13);
+            circle(part, 39, -7, 13);
+            circle(part, -39, -7, 4);
+            circle(part, 39, -7, 4);
+            path(part, 'M-9 -15H9 M-11 5H11', 'part-detail');
+            break;
+          case 'grip':
+            path(part, 'M-17 -49Q-17 -58 -7 -59H8Q18 -58 18 -48L15 -24L12 35Q12 43 5 44H-5Q-13 44 -14 35L-17 -24Z');
+            circle(part, 0, -42, 7);
+            circle(part, 0, -26, 3);
+            path(part, 'M-7 -11H7 M-7 0H7 M-5 12H5', 'part-detail');
+            break;
+          case 'hub':
+          case 'hubVertical': {
+            const vertical = type === 'hubVertical';
+            const hub = shape(part, 'g', {transform: vertical ? 'translate(0 -9) rotate(90)' : 'translate(0 -7)'});
+            rect(hub, -63, -29, 126, 58, 7, 'part');
+            for (const offset of [-42, 0, 42]) {
+              rect(hub, offset - 15, -17, 30, 32, 4, 'part-detail');
+              path(hub, 'M' + (offset - 8) + ' -10h16', 'part');
+            }
+            break;
+          }
+          case 'bank':
+          case 'bankVertical': {
+            const vertical = type === 'bankVertical';
+            const bank = shape(part, 'g', {transform: vertical ? 'translate(0 -17) rotate(90) scale(.86 1)' : 'translate(0 -11)'});
+            rect(bank, -60, -18, 120, 36, 7, 'part');
+            for (const offset of [-15, -5, 5, 15]) path(bank, 'M55 ' + offset + 'h5', 'part-detail');
+            path(bank, 'M-44 -8h17v16h-17Z', 'part-detail');
+            break;
+          }
+          case 'flightBattery':
+            rect(part, -20, -30, 40, 53, 6, 'part');
+            path(part, 'M-11 -24H11 M-11 -19H11 M-8 12H8', 'part-detail');
+            break;
+          case 'visionBattery':
+            path(part, 'M-32 -11Q-31 -19 -20 -20H18Q30 -20 32 -11V-1Q31 5 22 6H-22Q-31 5 -32 -1Z', 'part');
+            break;
+          case 'tools':
+            if (height > 60) {
+              path(part, 'M-74 -17Q-42 -28 -16 -17Q-44 -7 -74 -17Z M19 -18H60L69 -13L60 -8H19Z', 'part');
+              path(part, 'M-74 2Q-42 -9 -16 2Q-44 12 -74 2Z M19 -13H-1', 'part-detail');
+            }
+            break;
+        }
+      }
+
+      function addSlot(svg, [x, y, width, height, type, caption]) {
+        const group = shape(svg, 'g', {transform: 'translate(' + x + ' ' + y + ')'});
+        const isDrone = type === 'folded' || type === 'open';
+        const isCharging = type.startsWith('hub') || type.startsWith('bank') || type.endsWith('Battery');
+        rect(group, 0, 0, width, height, isDrone ? 13 : 9, isDrone ? 'drone-pocket' : isCharging ? 'pocket charging' : 'pocket');
+        if (isDrone) drone(group, width, height, type === 'open');
+        else drawPart(group, type, width, height);
+
+        let lines = [caption];
+        if (type === 'bankVertical') lines = ['Power', 'bank'];
+        if (type === 'hubVertical') lines = ['3’lü hub'];
+        let baseline = height - 16;
+        if (type === 'open') baseline = height - 22;
+        if (type === 'visionBattery') baseline = height - 11;
+        if (type === 'tools' && height <= 60) baseline = height / 2;
+        for (const [index, line] of lines.entries()) {
+          const text = shape(group, 'text', {x: width / 2, y: baseline - (lines.length - index - 1) * 19}, 'label');
+          text.textContent = line;
+        }
+      }
+
+      function drawPlan(svg, layout) {
+        const {width, depth, slots, drawer, wire, terminals} = layout;
+        svg.setAttribute('viewBox', '-6 -6 ' + (width + 12) + ' ' + (depth + 18));
+        if (!drawer) rect(svg, width / 2 - 29, depth - 3, 58, 14, 7, 'case-edge');
+        rect(svg, 0, 0, width, depth, drawer ? 10 : 20, 'case');
+        if (!drawer) rect(svg, 4, 4, width - 8, depth - 8, 16, 'rim');
+        if (wire) path(svg, wire, 'wire');
+        for (const slot of slots) addSlot(svg, slot);
+        for (const [x, y] of terminals || []) circle(svg, x, y, 3.7, 'terminal');
+      }
+
+      const observer = new ResizeObserver(entries => {
+        for (const {target, contentRect} of entries) {
+          if (!contentRect.width) continue;
+          const layout = layouts[target.dataset.plan];
+          const ratio = contentRect.width / (layout.width + 12);
+          const planFontSize = Math.max(14, 11 / ratio);
+          for (const label of target.querySelectorAll('.label')) label.setAttribute('font-size', planFontSize);
+        }
+      });
+
+      for (const svg of root.querySelectorAll('svg[data-plan]')) {
+        drawPlan(svg, layouts[svg.dataset.plan]);
+        observer.observe(svg);
+      }
+    })();
+  </script>
+</section>

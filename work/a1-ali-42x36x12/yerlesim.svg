@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="706" viewBox="0 0 1080 706" role="img" aria-labelledby="title desc">
+  <title id="title">A1 ve 42 × 36 × 12 cm çanta, ölçülü ön yerleşim</title>
+  <desc id="desc">Drone, gözlük, iki çubuklu kumanda ve powerbank gövdesi üstten gösteriliyor. Powerbank fiş alanı çanta dışına taşıyor. Hub, Grip, Vision pili, iki yedek pil ve küçük aksesuarlar için yer doğrulanmadı.</desc>
+  <defs>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0V5" stroke="#b9382f" stroke-width="1.8"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="706" fill="#fff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" fill="#182637">
+    <text x="42" y="52" font-size="31" font-weight="700">Antigravity A1 · 42 × 36 × 12 cm çanta</text>
+    <text x="42" y="83" font-size="16" fill="#46566b">Üstten ön yerleşim · kutular ekipmanın en dış ölçülerini gösterir</text>
+    <path d="M62 110V132M62 121H678M678 110V132M33 145H52M43 145V641M33 641H52" fill="none" stroke="#637589" stroke-width="1"/>
+    <rect x="261" y="110" width="218" height="22" fill="#fff"/>
+    <text x="370" y="126" text-anchor="middle" font-size="15">385 mm iç uzunluk</text>
+    <rect x="32" y="319" width="22" height="148" fill="#fff"/>
+    <text transform="translate(47 393) rotate(-90)" text-anchor="middle" font-size="15">310 mm iç genişlik</text>
+
+    <g transform="translate(62 145) scale(1.6)" stroke-width="0.9">
+      <rect width="385" height="310" fill="#eef2f6" stroke="#6a7e92" stroke-dasharray="4 2.5"/>
+      <rect x="1.1" y="2.5" width="382.8" height="167.3" fill="#e0ebf8" stroke="#4274ac"/>
+      <rect x="2" y="171.5" width="174" height="106" rx="2" fill="#e1f0ea" stroke="#398873"/>
+      <rect x="179" y="171.5" width="152" height="117" rx="2" fill="#e1f0ea" stroke="#398873"/>
+      <rect x="333" y="171.5" width="50.8" height="131" rx="2" fill="#fff0dd" stroke="#bc661b"/>
+      <rect x="333" y="302.5" width="50.8" height="30" fill="url(#hatch)" stroke="#b9382f"/>
+      <path d="M333 302.5h50.8" stroke="#8c2f27" stroke-width="1.2"/>
+      <path d="M0 310H385" fill="none" stroke="#344960" stroke-dasharray="4 2.5"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="370" y="262" font-size="22" font-weight="700">Koruyuculu A1</text>
+      <text x="370" y="289" font-size="16">382,8 × 167,3 mm · yükseklik 87,5 mm</text>
+      <text x="370" y="318" font-size="15" fill="#3d6285">Boyda nominal pay 1,1 mm/uç</text>
+      <text x="204" y="489" font-size="18" font-weight="700">Vision gözlük</text>
+      <text x="204" y="512" font-size="15">174 × 106 mm</text>
+      <text x="470" y="489" font-size="18" font-weight="700">Çift çubuklu kumanda</text>
+      <text x="470" y="512" font-size="15">152 × 117 mm</text>
+      <text transform="translate(629 519) rotate(-90)" font-size="16" font-weight="700">UGREEN PB721</text>
+    </g>
+
+    <path d="M677 659H720V587" fill="none" stroke="#b9382f" stroke-width="1.4"/>
+    <text x="736" y="582" font-size="17" font-weight="700" fill="#9a3029">Fiş boşluğu çantayı aşıyor</text>
+    <text x="736" y="606" font-size="15" fill="#46566b">30 mm alanın 22,5 mm’si dışarıda</text>
+
+    <path d="M713 142V520" fill="none" stroke="#c3ccd5"/>
+    <text x="735" y="165" font-size="20" font-weight="700">Konumu doğrulanacaklar</text>
+    <text x="735" y="201" font-size="17">Üç pil takılı hub ve USB-C fişi</text>
+    <text x="735" y="234" font-size="17">Grip hareket kumandası</text>
+    <text x="735" y="267" font-size="17">Vision gözlük pili</text>
+    <text x="735" y="300" font-size="17">İki yedek uçuş pili</text>
+    <text x="735" y="333" font-size="17">Pervaneler, ip ve tornavida</text>
+    <text x="735" y="390" font-size="20" font-weight="700">Kapalı iç yükseklik</text>
+    <text x="735" y="425" font-size="17">107 mm nominal · drone 87,5 mm</text>
+    <text x="735" y="451" font-size="15" fill="#46566b">Destek ve pedlerden önce 19,5 mm pay</text>
+    <text x="735" y="492" font-size="15" fill="#46566b">Taban köşeleri ve gerçek kontur ölçülecek.</text>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" role="img" aria-labelledby="title desc">
+  <title id="title">01 ve 02 parçalarının çantadaki yerleri</title>
+  <desc id="desc">Sap ön taraftadır. Vision pili yuvası UGREEN taşıyıcısının üstünde ön soldadır. İki EVA destek drone altında tabandadır, yerleri fiziksel temasa göre ayarlanır.</desc>
+  <style>
+    text{font-family:Helvetica,Arial,sans-serif;fill:#26374e}
+    .title{font-size:36px;font-weight:700}.sub{font-size:18px;fill:#49647d}.heading{font-size:25px;font-weight:700}
+    .body{font-size:18px}.small{font-size:15px;fill:#49647d}.label{font-size:14px;font-weight:700;text-anchor:middle}
+    .panel{fill:#fff;stroke:#d5e0ec;stroke-width:1.5}.guide{fill:none;stroke:#627f99;stroke-width:1.5}
+  </style>
+  <rect width="1160" height="700" fill="#eef4f9"/>
+  <text class="title" x="36" y="57">01 ve 02 · Çantada nereye oturuyor?</text>
+  <text class="sub" x="38" y="89">42 × 36 × 12 cm çanta · Sap sana bakacak şekilde üstten görünüm</text>
+  <rect class="panel" x="36" y="119" width="634" height="543" rx="17"/>
+  <rect class="panel" x="689" y="119" width="435" height="543" rx="17"/>
+  <text class="small" x="99" y="153">Arka · Menteşe</text>
+  <text class="small" x="99" y="628">Ön · Sap</text>
+
+  <g transform="translate(99 168) scale(1.31)">
+    <rect fill="#f8fbfd" stroke="#58718a" stroke-width="1.6" width="385" height="310"/>
+    <path stroke="#7892af" stroke-width="3" d="M69 -3h45m156 0h45"/>
+    <path d="M163 311v9q0 5 6 5h47q6 0 6-5v-9" fill="none" stroke="#58718a" stroke-width="3"/>
+    <rect x="157" y="15.3" width="71" height="140" rx="12" fill="#b7d4f0" stroke="#7197bc"/>
+    <circle cx="84.75" cy="85.65" r="83.65" fill="#dceafa" stroke="#7197bc"/>
+    <circle cx="300.25" cy="85.65" r="83.65" fill="#dceafa" stroke="#7197bc"/>
+    <text class="label" x="192.5" y="92">A1</text>
+    <g fill="#bce0d2" stroke="#397c66" stroke-width="1.4" stroke-dasharray="4 2">
+      <rect x="56.75" y="8.5" width="56" height="23" rx="4"/>
+      <rect x="272.25" y="8.5" width="56" height="23" rx="4"/>
+    </g>
+    <text class="label" x="84.75" y="25">02</text>
+    <text class="label" x="300.25" y="25">02</text>
+    <rect x="2" y="177" width="131" height="54" rx="3" fill="#f2dbad" stroke="#ad8449"/>
+    <text class="label" x="67.5" y="225">UGREEN</text>
+    <rect x="24" y="181.15" width="87.3" height="45.7" rx="7" fill="#92c7b4" stroke="#3c7c66" stroke-width="1.5"/>
+    <path d="M24 195h-6c-10 0-10 18 0 18h6v-5h-6c-4 0-4-8 0-8h6z" fill="#518f7b"/>
+    <text class="label" x="68" y="208">01</text>
+    <text class="label" x="165" y="199" style="font-size:10.8px;text-anchor:start">UGREEN’in üstünde</text>
+    <path class="guide" d="M162 196H113"/>
+    <rect x="2" y="248" width="137" height="60" rx="3" fill="#f6e3be" stroke="#b1935d"/>
+    <rect x="160" y="192" width="174" height="106" rx="9" fill="#deebe8" stroke="#759891"/>
+    <rect x="337.4" y="165" width="45" height="143" rx="6" fill="#e0e9f7" stroke="#8da5c2"/>
+    <text class="label" x="70.5" y="285">Hub</text>
+    <text class="label" x="247" y="250">Vision gözlük</text>
+    <text class="label" x="359.9" y="241" style="font-size:12px">Grip</text>
+  </g>
+
+  <text class="heading" x="718" y="164">01 · Ön sol, üst kat</text>
+  <text class="body" x="719" y="198">Pili fotoğraftaki gibi yuvasına oturt.</text>
+  <text class="body" x="719" y="223">Halka açık uçtan dışarı kalsın.</text>
+  <text class="body" x="719" y="248">Yuva, UGREEN’in üzerindeki ayrı rafa gelir.</text>
+
+  <path d="M719 274h372" stroke="#d6e2ed"/>
+  <text class="heading" x="718" y="319">02 · Taban, drone’un altında</text>
+  <text class="body" x="719" y="354">İki parçanın EVA yüzü yukarı bakar.</text>
+  <text class="body" x="719" y="379">Kesik çizgiler deneme yerlerini gösteriyor.</text>
+  <text class="body" x="719" y="404">Destekleri sağlam temasa göre kaydır.</text>
+
+  <rect x="718" y="444" width="377" height="153" rx="12" fill="#edf5f8"/>
+  <path d="M740 486h137v13h-43v14h-51v-14h-43z" fill="#d4e6f4" stroke="#638eae"/>
+  <rect x="775" y="515" width="68" height="7" rx="2" fill="#add8c5" stroke="#518c73"/>
+  <rect x="770" y="522" width="78" height="11" rx="2" fill="#b6cfea" stroke="#5f86ac"/>
+  <path d="M739 536h139" stroke="#637e96"/>
+  <path class="guide" d="M877 491h20m-51 27h51m-44 17h44"/>
+  <text class="small" x="903" y="495">Sağlam temas noktası</text>
+  <text class="small" x="903" y="522">İnce EVA</text>
+  <text class="small" x="903" y="542">02 ve çanta tabanı</text>
+  <text class="small" x="740" y="577">Lens ve ince ızgara altında boşluk bırak.</text>
+</svg>

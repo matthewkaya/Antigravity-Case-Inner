@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="810" viewBox="0 0 1280 810" role="img" aria-labelledby="title description">
+  <title id="title">Vision pili yuvası ve drone desteklerinin montajı</title>
+  <desc id="description">Pil uzun yüzüyle açık uçlu yuvaya konur. Kayış ortadaki iki dar delikten geçirilir. Drone için iki ayrı EVA kaplı destek temas noktalarına göre yerleştirilir.</desc>
+  <defs>
+    <style>
+      text{font-family:Helvetica,Arial,sans-serif;fill:#24354c}
+      .title{font-size:39px;font-weight:700}.section{font-size:25px;font-weight:700}
+      .subtitle{font-size:18px;fill:#465b73}.caption{font-size:17px}.bold{font-weight:700}
+      .small{font-size:15px;fill:#465b73}.white{fill:#fff}.center{text-anchor:middle}
+      .card{fill:white;stroke:#d4dfea;stroke-width:1.5}.frame{fill:#b9d1ed;stroke:#54799e;stroke-width:2}
+      .stop{fill:#729bc4;stroke:#426589;stroke-width:1.4}.slot{fill:#fff;stroke:#54799e;stroke-width:1.4}
+      .hole{fill:#fff;stroke:#6b8cab;stroke-width:1.4}.shell{fill:#edf4fc;stroke:#7295b8;stroke-width:2}
+      .edge{fill:none;stroke:#67819a;stroke-width:1.4}.guide{fill:none;stroke:#66819d;stroke-width:2;marker-end:url(#arrow)}
+      .strap{fill:#d4883f;stroke:#9d551b;stroke-width:1.5}.foam{fill:#b7ddcb;stroke:#4d8b70;stroke-width:1.5}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#66819d"/>
+    </marker>
+    <g id="cradle">
+      <rect class="frame" x="0" y="0" width="247" height="148" rx="9"/>
+      <rect class="hole" x="31" y="35" width="61" height="78" rx="6"/>
+      <rect class="hole" x="155" y="35" width="61" height="78" rx="6"/>
+      <rect class="slot" x="99" y="8" width="49" height="9" rx="3"/>
+      <rect class="slot" x="99" y="131" width="49" height="9" rx="3"/>
+      <path class="stop" d="M33 0h45v6H33z M168 0h45v6h-45z M33 142h45v6H33z M168 142h45v6h-45z"/>
+    </g>
+    <g id="drone-pad">
+      <rect class="frame" x="0" y="0" width="86" height="35" rx="6"/>
+      <rect class="slot" x="12" y="7" width="8" height="21" rx="2"/>
+      <rect class="slot" x="66" y="7" width="8" height="21" rx="2"/>
+    </g>
+    <g id="guard">
+      <circle class="shell" r="82"/>
+      <circle class="edge" r="68"/>
+      <path class="edge" opacity=".35" d="M-67 0h134 M0 -67v134 M-48 -48l96 96 M-48 48l96 -96"/>
+      <circle cx="0" cy="0" r="5" fill="#6583a1"/>
+    </g>
+  </defs>
+
+  <rect width="1280" height="810" fill="#eff4f9"/>
+  <text class="title" x="38" y="61">01 ve 02 · Montaj çizimi</text>
+  <text class="subtitle" x="40" y="94">Antigravity A1 çanta içi parçaları</text>
+
+  <rect class="card" x="38" y="126" width="584" height="629" rx="18"/>
+  <rect class="card" x="648" y="126" width="594" height="629" rx="18"/>
+
+  <text class="section" x="65" y="170">01 · Vision pili yuvası</text>
+  <text class="subtitle" x="66" y="202">Askı halkası ve USB-C aynı açık uçta kalır.</text>
+
+  <use href="#cradle" x="103" y="238"/>
+  <text class="caption bold" x="392" y="266">Kayış yuvaları</text>
+  <text class="small" x="392" y="290">Ortadaki iki dar yarık</text>
+  <path class="guide" d="M378 257H294L257 251"/>
+  <path class="guide" d="M378 299H370V376H257"/>
+
+  <use href="#cradle" x="103" y="448"/>
+  <path d="M354 488h12a15 15 0 0 1 0 30h-12v-8h12a7 7 0 0 0 0-14h-12z" fill="#394f65" stroke="#253a50" stroke-width="1.4"/>
+  <rect x="97" y="456" width="260" height="130" rx="15" fill="#394f65" stroke="#253a50" stroke-width="2"/>
+  <text x="116" y="514" style="fill:#fff;font-size:17px;font-weight:700">Vision pili</text>
+  <rect class="strap" x="210" y="447" width="34" height="151" rx="5"/>
+  <rect x="214" y="502" width="26" height="29" rx="4" fill="#efaf72" stroke="#9d551b" stroke-width="1.5"/>
+  <rect x="349" y="525" width="10" height="24" rx="4" fill="#152836" stroke="#9db5ce" stroke-width="1.4"/>
+  <text class="caption bold" x="397" y="542">USB-C</text>
+  <path class="guide" d="M383 535H366"/>
+  <text class="caption bold" x="359" y="428">Boyun askısı halkası</text>
+  <path class="guide" d="M375 437V485"/>
+  <text class="caption bold" x="310" y="630">15 mm cırt kayış</text>
+  <path class="guide" d="M296 624H233V605"/>
+  <text class="caption" x="66" y="685">Kayışı alttan geçir, pilin üstünde birleştir.</text>
+  <text class="small" x="66" y="713">Daha sonra bu yuva UGREEN’in üst taşıyıcısına oturur.</text>
+
+  <text class="section" x="675" y="170">02 · İki drone desteği</text>
+  <text class="subtitle" x="676" y="202">Düz yüz tabana, ince EVA yukarı bakar.</text>
+
+  <use href="#drone-pad" x="696" y="244"/>
+  <use href="#drone-pad" x="805" y="244"/>
+  <text class="caption bold" x="925" y="266">Tek baskı, iki ayrı parça</text>
+
+  <g transform="translate(948 417)">
+    <use href="#guard" x="-105"/>
+    <use href="#guard" x="105"/>
+    <path class="shell" d="M-28 -59 Q0 -71 28 -59 Q34 -50 33 0 L29 48 Q27 65 0 68 Q-27 65 -29 48 L-33 0 Q-34 -50 -28 -59Z"/>
+    <circle cx="0" cy="-43" r="10" fill="#4a647b"/>
+    <circle cx="0" cy="-43" r="4" fill="#a0b9ce"/>
+  </g>
+  <text class="small center" x="947" y="520">Lens, pervane ve ince ızgaralar boşta kalır.</text>
+
+  <g transform="translate(688 555)">
+    <path class="shell" d="M0 5h235v17h-74v15h-86V22H0z"/>
+    <rect class="foam" x="66" y="39" width="104" height="8" rx="3"/>
+    <rect class="frame" x="60" y="47" width="116" height="13" rx="3"/>
+    <path class="edge" d="M0 64h236"/>
+    <text class="small" x="274" y="16">Sağlam temas yüzeyi</text>
+    <text class="small" x="274" y="45">İnce EVA</text>
+    <text class="small" x="274" y="67">PLA destek ve çanta tabanı</text>
+    <path class="edge" d="M264 12H235 M264 41H174 M264 63H178"/>
+  </g>
+  <text class="caption" x="676" y="683">İki desteği sağlam temas noktalarının altına kaydır.</text>
+  <text class="small" x="676" y="713">Yerleri sabitlemeden kapağı bastırmadan kapatıp dene.</text>
+</svg>
